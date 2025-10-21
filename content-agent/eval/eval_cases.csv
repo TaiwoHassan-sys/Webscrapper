@@ -1,0 +1,3 @@
+subject,sender,date,text,expected_category
+Sample AI piece,news@aiweekly.com,2025-10-10,"OpenAI announces a small model update...",artificial intelligence & tech
+Business model canvas,insights@biz.com,2025-10-09,"We explore pricing strategies and...",business management tips and models
